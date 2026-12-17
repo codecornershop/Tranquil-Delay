@@ -31,7 +31,7 @@ Enjoy.
 - Mono/stereo only
 
 ## What I've learned so far
-- The audio thread has a hard deadline. Work that can not be bounded - allocation, blocking, big memory writes - doesn't belong there. My clear buffer button doesa large zero-fill inside `processBlock`; it works, but it's the wrong place for it.
+- The audio thread has a hard deadline. Work that can not be bounded - allocation, blocking, big memory writes - doesn't belong there. My clear buffer button does a large zero-fill inside `processBlock`; it works, but it's the wrong place for it.
 
 ## License
 MIT (see LICENSE)
